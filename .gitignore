@@ -1,0 +1,15 @@
+bin/
+obj/
+out/
+publish/
+.vs/
+.vscode/
+*.user
+*.log
+App_Data/
+*.dll
+*.pdb
+packages/
+wwwroot/lib/
+Thumbs.db
+Desktop.ini
